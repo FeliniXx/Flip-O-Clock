@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="Relógio">
+        <SwitchPreference android:key="format24" android:title="Formato 24 horas" android:defaultValue="true" />
+        <SwitchPreference android:key="seconds" android:title="Exibir segundos" android:defaultValue="true" />
+        <SwitchPreference android:key="stacked" android:title="Vertical sobreposto" android:summary="Retrato: HH sobre MM (sobre SS). Na horizontal é sempre em linha." android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Informações">
+        <SwitchPreference android:key="show_date" android:title="Data e dia da semana" android:defaultValue="true" />
+        <SwitchPreference android:key="show_battery" android:title="Bateria" android:defaultValue="true" />
+        <SwitchPreference android:key="show_alarm" android:title="Próximo alarme" android:defaultValue="true" />
+        <SwitchPreference android:key="show_notifs" android:title="Ícones de notificações" android:defaultValue="true" />
+        <Preference android:key="notif_access" android:title="Conceder acesso a notificações" android:summary="Necessário para exibir os ícones" />
+        <SwitchPreference android:key="show_weather" android:title="Clima (temperatura)" android:summary="Usa internet e localização aproximada (Open-Meteo)" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Tela e proteção AMOLED">
+        <SwitchPreference android:key="pixel_shift" android:title="Proteção contra burn-in" android:summary="Desloca o relógio alguns pixels a cada minuto" android:defaultValue="true" />
+        <ListPreference android:key="brightness" android:title="Brilho" android:summary="%s" android:entries="@array/bright_entries" android:entryValues="@array/bright_values" android:defaultValue="0.10" />
+        <SwitchPreference android:key="night_dim" android:title="Escurecimento noturno" android:summary="Brilho mínimo no período abaixo" android:defaultValue="false" />
+        <ListPreference android:key="night_start" android:title="Início do escurecimento" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="22" />
+        <ListPreference android:key="night_end" android:title="Fim do escurecimento" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="6" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Agendamento (modo Always On)">
+        <SwitchPreference android:key="schedule" android:title="Exibir apenas no horário" android:summary="Fora do período a tela é liberada para apagar" android:defaultValue="false" />
+        <ListPreference android:key="sch_start" android:title="Início" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="20" />
+        <ListPreference android:key="sch_end" android:title="Fim" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="7" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Gestos">
+        <ListPreference android:key="exit" android:title="Sair com" android:summary="%s" android:entries="@array/exit_entries" android:entryValues="@array/exit_values" android:defaultValue="double" />
+    </PreferenceCategory>
+</PreferenceScreen>

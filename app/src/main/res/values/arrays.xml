@@ -1,0 +1,80 @@
+<resources>
+    <string-array name="hours_entries">
+        <item>00h</item>
+        <item>01h</item>
+        <item>02h</item>
+        <item>03h</item>
+        <item>04h</item>
+        <item>05h</item>
+        <item>06h</item>
+        <item>07h</item>
+        <item>08h</item>
+        <item>09h</item>
+        <item>10h</item>
+        <item>11h</item>
+        <item>12h</item>
+        <item>13h</item>
+        <item>14h</item>
+        <item>15h</item>
+        <item>16h</item>
+        <item>17h</item>
+        <item>18h</item>
+        <item>19h</item>
+        <item>20h</item>
+        <item>21h</item>
+        <item>22h</item>
+        <item>23h</item>
+    </string-array>
+    <string-array name="hours_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+    </string-array>
+    <string-array name="bright_entries">
+        <item>Automático (sistema)</item>
+        <item>Mínimo (1%)</item>
+        <item>5%</item>
+        <item>10%</item>
+        <item>25%</item>
+        <item>50%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="bright_values">
+        <item>-1</item>
+        <item>0.01</item>
+        <item>0.05</item>
+        <item>0.10</item>
+        <item>0.25</item>
+        <item>0.50</item>
+        <item>1.0</item>
+    </string-array>
+    <string-array name="exit_entries">
+        <item>Duplo toque</item>
+        <item>Toque simples</item>
+    </string-array>
+    <string-array name="exit_values">
+        <item>double</item>
+        <item>single</item>
+    </string-array>
+</resources>
