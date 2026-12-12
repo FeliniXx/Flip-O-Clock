@@ -1,6 +1,10 @@
 package com.flipoclock
 
 import android.app.Activity
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
 import android.os.Build
 import android.os.Bundle
 import android.view.View
@@ -9,8 +13,17 @@ import android.view.WindowInsetsController
 import android.view.WindowManager
 
 class AlwaysOnActivity : Activity() {
+    companion object { @Volatile var showing = false }
+
+    // Botão de energia com o relógio ativo: encerra a tela do relógio e deixa o aparelho apagar.
+    private val offRx = object : BroadcastReceiver() {
+        override fun onReceive(c: Context, i: Intent) { finish() }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        showing = true
+        registerReceiver(offRx, IntentFilter(Intent.ACTION_SCREEN_OFF))
         setShowWhenLocked(true)
         setTurnScreenOn(true)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
@@ -31,6 +44,12 @@ class AlwaysOnActivity : Activity() {
         }
         setContentView(v)
         hideBars()
+    }
+
+    override fun onDestroy() {
+        try { unregisterReceiver(offRx) } catch (_: Exception) { }
+        showing = false
+        super.onDestroy()
     }
 
     override fun onWindowFocusChanged(hasFocus: Boolean) {

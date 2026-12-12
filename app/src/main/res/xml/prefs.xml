@@ -25,6 +25,12 @@
         <ListPreference android:key="sch_start" android:title="Início" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="20" />
         <ListPreference android:key="sch_end" android:title="Fim" android:summary="%s" android:entries="@array/hours_entries" android:entryValues="@array/hours_values" android:defaultValue="7" />
     </PreferenceCategory>
+    <PreferenceCategory android:title="Ativação automática">
+        <SwitchPreference android:key="auto_on" android:title="Ativar ao apagar a tela" android:summary="Exibe o relógio sempre que a tela desligar. Pressione o botão de energia com o relógio ativo para apagar a tela de vez." android:defaultValue="false" />
+        <SwitchPreference android:key="auto_charging" android:title="Somente carregando" android:summary="Economiza bateria: ativa apenas com o carregador conectado" android:defaultValue="false" />
+        <Preference android:key="overlay_perm" android:title="Permissão: exibir sobre outros apps" android:summary="Obrigatória para abrir o relógio com a tela apagada" />
+        <Preference android:key="battery_perm" android:title="Bateria: permitir uso sem restrições" android:summary="Evita que o sistema encerre o serviço em segundo plano" />
+    </PreferenceCategory>
     <PreferenceCategory android:title="Gestos">
         <ListPreference android:key="exit" android:title="Sair com" android:summary="%s" android:entries="@array/exit_entries" android:entryValues="@array/exit_values" android:defaultValue="double" />
     </PreferenceCategory>
